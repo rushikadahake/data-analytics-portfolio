@@ -4,7 +4,8 @@
 MySQL was used to store, query and analyse the e-commerce dataset.
 
 ## File Included
-- `Ecommerce_Returns_Queries.sql`
+- `Ecommerce Return Behavior & Product Risk Scorer.sql`
+-`E-commerce_Returns_ER_diagram.mwb`
 
 ## SQL Analysis
 - Total number of orders.
